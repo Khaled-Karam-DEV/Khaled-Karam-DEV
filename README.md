@@ -13,8 +13,8 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/khaledkaram688?style=for-the-badge&color=00E5FF&labelColor=0D1117&logo=github)](https://github.com/khaledkaram688)
-[![Profile Views](https://komarev.com/ghpvc/?username=khaledkaram688&color=00E5FF&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/khaledkaram688)
+[![GitHub followers](https://img.shields.io/github/followers/Khaled-Karam-DEV?style=for-the-badge&color=00E5FF&labelColor=0D1117&logo=github)](https://github.com/Khaled-Karam-DEV)
+[![Profile Views](https://komarev.com/ghpvc/?username=Khaled-Karam-DEV&color=00E5FF&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Khaled-Karam-DEV)
 
 </div>
 
@@ -107,27 +107,27 @@
 | Project | Stack | Overview |
 | :--- | :--- | :--- |
 | **[Clothify](https://github.com/Bug-Producers/Clothify-)** | Flutter (Mobile/Web/Desktop), Riverpod, GoRouter, Supabase | Clothing store using MVVM architecture, Supabase Auth and PostgreSQL RLS, atomic order RPCs, RBAC admin dashboard, and unit/widget/E2E tests. |
-| **HealthLink Suite** ([Mobile](https://github.com/khaledkaram688/healthlink_mobile) · [Desktop](https://github.com/khaledkaram688/healthlink_desktop) · [Backend](https://github.com/khaledkaram688/healthlink-backend)) | Flutter, Firebase, C++, Docker | Multi-platform healthcare system with a patient booking mobile app, Windows clinic dashboard (schedules, financials, ratings), and a containerized C++ backend. |
-| **[Zyntro](https://github.com/khaledkaram688/Zyntro)** | Flutter, Next.js, Spring Boot | Bilingual (EN/AR) electronics e-commerce platform with a Flutter mobile app, Next.js storefront and admin panel, smart search, and load-tested checkout. |
-| **[Iman Mate](https://github.com/khaledkaram688/iman_mate_mobile_app)** | Flutter, Dart | Modular mobile companion app with authentication, home overview, and prayer tracking. |
-| **[SkyWhisper](https://github.com/khaledkaram688/SkyWhisper-mobile)** | Flutter, Dart | Cross-platform weather dashboard and analytics mobile app. |
-| **[Projecto-Messio](https://github.com/khaledkaram688/Projecto-Messio)** | Flutter, C++, ESP32 | Distributed IoT system connecting a Flutter mobile interface and C++ backend to ESP32 hardware. |
+| **HealthLink Suite** ([Mobile](https://github.com/Khaled-Karam-DEV/healthlink_mobile) · [Desktop](https://github.com/Khaled-Karam-DEV/healthlink_desktop) · [Backend](https://github.com/Khaled-Karam-DEV/healthlink-backend)) | Flutter, Firebase, C++, Docker | Multi-platform healthcare system with a patient booking mobile app, Windows clinic dashboard (schedules, financials, ratings), and a containerized C++ backend. |
+| **[Zyntro](https://github.com/Khaled-Karam-DEV/Zyntro)** | Flutter, Next.js, Spring Boot | Bilingual (EN/AR) electronics e-commerce platform with a Flutter mobile app, Next.js storefront and admin panel, smart search, and load-tested checkout. |
+| **[Iman Mate](https://github.com/Khaled-Karam-DEV/iman_mate_mobile_app)** | Flutter, Dart | Modular mobile companion app with authentication, home overview, and prayer tracking. |
+| **[SkyWhisper](https://github.com/Khaled-Karam-DEV/SkyWhisper-mobile)** | Flutter, Dart | Cross-platform weather dashboard and analytics mobile app. |
+| **[Projecto-Messio](https://github.com/Khaled-Karam-DEV/Projecto-Messio)** | Flutter, C++, ESP32 | Distributed IoT system connecting a Flutter mobile interface and C++ backend to ESP32 hardware. |
 
 ---
 
 ## GitHub Stats
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=khaledkaram688&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=khaledkaram688&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=FF6B35&currStreakLabel=00E5FF" alt="GitHub Streak"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Khaled-Karam-DEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Khaled-Karam-DEV&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=FF6B35&currStreakLabel=00E5FF" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaledkaram688&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khaled-Karam-DEV&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khaledkaram688&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00E5FF&line=00E5FF&point=FFFFFF" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Khaled-Karam-DEV&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00E5FF&line=00E5FF&point=FFFFFF" alt="Contribution Graph"/>
 </div>
 
 ---
@@ -136,9 +136,9 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-khaledkaram688-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khaledkaram688)
+[![GitHub](https://img.shields.io/badge/GitHub-Khaled--Karam--DEV-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khaled-Karam-DEV)
 [![Email](https://img.shields.io/badge/Email-khaledkaram516@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaledkaram516@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Khaled_Karam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaled-karam-898617389/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Khaled_Karam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaled-karam-dev/)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ecaa9b714bc162da)
 ![Discord](https://img.shields.io/badge/Discord-desocuit-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
