@@ -20,26 +20,18 @@
 
 ---
 
-## ⚡ Who Am I?
+## ⚡ About Me
 
-```dart
-class Developer {
-  final String name      = "Khaled Karam";
-  final String alias     = "khaledkaram688";
-  final String role      = "Flutter Mobile & Full-Stack Software Engineer";
-  final String location  = "🇪🇬 Egypt";
-  final String freelance = "Available on Upwork";
+> I'm **Khaled Karam**, a **Flutter Mobile & Full-Stack Software Engineer** based in **Egypt** 🇪🇬.  
+> I turn product ideas into fast, reliable cross-platform apps and scalable backends—with native **English & Arabic (RTL)** polish.
 
-  final List<String> currentFocus = [
-    "Cross-platform Flutter apps (iOS, Android, Web & Desktop)",
-    "Supabase & Firebase auth, RLS, and real-time backends",
-    "Spring Boot & C++ REST APIs with Docker",
-    "Bilingual English / Arabic (RTL) user experiences",
-  ];
-
-  final String motto = "Build clean architecture. Ship reliable products. Repeat.";
-}
-```
+| | |
+| :--- | :--- |
+| 🎯 **Primary Focus** | Cross-platform **Flutter** apps (iOS, Android, Web & Windows Desktop) |
+| ⚙️ **Backend & Cloud** | **Supabase** (Auth, RLS, RPCs), **Firebase**, **Spring Boot**, **C++** & **Docker** |
+| 🌐 **Web & Full-Stack** | **Next.js**, **React**, **TypeScript** & role-based admin dashboards |
+| 🌍 **Localization** | Native bilingual **English / Arabic (RTL)** UX & responsive design |
+| 💼 **Availability** | Open for freelance projects & MVPs on **[Upwork](https://www.upwork.com/freelancers/~01ecaa9b714bc162da)** |
 
 ---
 
@@ -149,6 +141,7 @@ class Developer {
 [![Email](https://img.shields.io/badge/Email-khaledkaram516@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaledkaram516@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Khaled_Karam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaled-karam-898617389/)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ecaa9b714bc162da)
+![Discord](https://img.shields.io/badge/Discord-desocuit-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
 </div>
 
