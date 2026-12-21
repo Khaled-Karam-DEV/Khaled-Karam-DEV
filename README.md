@@ -146,6 +146,7 @@ class Developer {
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-khaledkaram688-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khaledkaram688)
+[![Email](https://img.shields.io/badge/Email-khaledkaram516@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaledkaram516@gmail.com)
 
 </div>
 
