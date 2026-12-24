@@ -133,7 +133,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Khaled--Karam--DEV-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Khaled-Karam-DEV)
-[![Email](https://img.shields.io/badge/Email-khaledkaram516@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaledkaram516@gmail.com)
+[![Email](https://img.shields.io/badge/Email-khaledkaramdev1001@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaledkaramdev1001@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Khaled_Karam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaled-karam-dev/)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ecaa9b714bc162da)
 ![Discord](https://img.shields.io/badge/Discord-desocuit-5865F2?style=for-the-badge&logo=discord&logoColor=white)
