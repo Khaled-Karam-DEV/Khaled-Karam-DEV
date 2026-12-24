@@ -106,10 +106,10 @@
 
 | Project | Stack | Overview |
 | :--- | :--- | :--- |
+| **[Zyntro](https://github.com/Khaled-Karam-DEV/Zyntro)** ([Web demo](https://zyntro-store.vercel.app) · [Mobile demo](https://zyntro-store.vercel.app/mobile-demo/index.html)) | Flutter, Next.js, Spring Boot | Bilingual (EN/AR) electronics e-commerce platform with a Flutter mobile app, Next.js storefront and admin panel, smart search, and load-tested checkout. |
+| **[Quizmo](https://github.com/Khaled-Karam-DEV/quizmo)** ([Live app](https://playquizmo.vercel.app)) | Next.js, TypeScript, Supabase, Gemini | Real-time multiplayer quiz app. Players join by PIN or QR code, no sign-up. AI topic generator, Postgres Row Level Security and server-side scoring. |
 | **[Clothify](https://github.com/Bug-Producers/Clothify-)** | Flutter (Mobile/Web/Desktop), Riverpod, GoRouter, Supabase | Clothing store using MVVM architecture, Supabase Auth and PostgreSQL RLS, atomic order RPCs, RBAC admin dashboard, and unit/widget/E2E tests. |
 | **HealthLink Suite** ([Mobile](https://github.com/Khaled-Karam-DEV/healthlink_mobile) · [Desktop](https://github.com/Khaled-Karam-DEV/healthlink_desktop) · [Backend](https://github.com/Khaled-Karam-DEV/healthlink-backend)) | Flutter, Firebase, C++, Docker | Multi-platform healthcare system with a patient booking mobile app, Windows clinic dashboard (schedules, financials, ratings), and a containerized C++ backend. |
-| **[Zyntro](https://github.com/Khaled-Karam-DEV/Zyntro)** ([Live demo](https://zyntro-store.vercel.app)) | Flutter, Next.js, Spring Boot | Bilingual (EN/AR) electronics e-commerce platform with a Flutter mobile app, Next.js storefront and admin panel, smart search, and load-tested checkout. |
-| **[Quizmo](https://github.com/Khaled-Karam-DEV/quizmo)** ([Live app](https://playquizmo.vercel.app)) | Next.js, TypeScript, Supabase, Gemini | Real-time multiplayer quiz app. Players join by PIN or QR code, no sign-up. AI topic generator, Postgres Row Level Security and server-side scoring. |
 | **[Iman Mate](https://github.com/Khaled-Karam-DEV/iman_mate_mobile_app)** | Flutter, Dart | Modular mobile companion app with authentication, home overview, and prayer tracking. |
 | **[SkyWhisper](https://github.com/Khaled-Karam-DEV/SkyWhisper-mobile)** | Flutter, Dart | Cross-platform weather dashboard and analytics mobile app. |
 | **[Projecto-Messio](https://github.com/Khaled-Karam-DEV/Projecto-Messio)** | Flutter, C++, ESP32 | Distributed IoT system connecting a Flutter mobile interface and C++ backend to ESP32 hardware. |
@@ -125,10 +125,6 @@
 
 <div align="center">
   <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khaled-Karam-DEV&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Khaled-Karam-DEV&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00E5FF&line=00E5FF&point=FFFFFF" alt="Contribution Graph"/>
 </div>
 
 ---
