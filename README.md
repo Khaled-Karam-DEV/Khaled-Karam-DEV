@@ -104,10 +104,21 @@
 
 ## Featured Projects
 
+> The businesses in the demos are invented. The web demos open without an account.
+
 | Project | Stack | Overview |
 | :--- | :--- | :--- |
 | **[Zyntro](https://github.com/Khaled-Karam-DEV/Zyntro)** ([Web demo](https://zyntro-store.vercel.app) · [Mobile demo](https://zyntro-store.vercel.app/mobile-demo/index.html)) | Flutter, Next.js, Spring Boot | Bilingual (EN/AR) electronics e-commerce platform with a Flutter mobile app, Next.js storefront and admin panel, smart search, and load-tested checkout. |
 | **[Quizmo](https://github.com/Khaled-Karam-DEV/quizmo)** ([Live app](https://playquizmo.vercel.app)) | Next.js, TypeScript, Supabase, Gemini | Real-time multiplayer quiz app. Players join by PIN or QR code, no sign-up. AI topic generator, Postgres Row Level Security and server-side scoring. |
+| **[Holdwell](https://github.com/Khaled-Karam-DEV/holdwell)** ([Web demo](https://holdwell-keys.vercel.app)) | React, TypeScript, Flutter, Supabase | Booking with deposits, in English and Arabic. Every free time is a key on a wall. The database refuses two bookings for one time, tested with 40 customers at once. |
+| **[Halfstub](https://github.com/Khaled-Karam-DEV/halfstub)** ([Web demo](https://halfstub.vercel.app)) | Flutter, Supabase | Door app for small venues. The phone scans a ticket and tears it on the screen, and the connected doors know. Works over local Wi-Fi, without internet. |
+| **[Fantail](https://github.com/Khaled-Karam-DEV/fantail)** ([Web demo](https://fantail-physio.vercel.app)) | Flutter, MoveNet, Supabase | Home exercises for physio clinics. The camera counts each full movement on the phone, and no video is saved or sent. |
+| **[Homestretch](https://github.com/Khaled-Karam-DEV/homestretch)** ([Web demo](https://homestretch-street.vercel.app)) | Flutter, Supabase, OpenStreetMap | Deliveries for shops with their own drivers. The route becomes one straight street, and the database refuses "delivered" without a photo. |
+| **[Onceover](https://github.com/Khaled-Karam-DEV/onceover)** ([Web demo](https://onceover-bills.vercel.app)) | React, TypeScript, Supabase | Reads supplier bills from PDFs and stops a business paying the same one twice. |
+| **[Stairwell](https://github.com/Khaled-Karam-DEV/stairwell)** ([Web demo](https://stairwell-house.vercel.app)) | React, TypeScript, Supabase | Repairs for small landlords. A repair closes only when the tenant says it is fixed. |
+| **[Purl](https://github.com/Khaled-Karam-DEV/purl)** ([Web demo](https://purl-cloth.vercel.app)) | React, TypeScript, Canvas, Supabase | Shift planner for small teams. A Postgres constraint makes double-booking impossible. |
+| **[Lowcard](https://github.com/Khaled-Karam-DEV/lowcard)** | Flutter, Supabase | Stock for small workshops. Works without signal, and a red card comes up when it is time to order. |
+| **[Firstrise](https://github.com/Khaled-Karam-DEV/firstrise)** | Flutter, Supabase, GLSL | Pre-orders for a small bakery, with each loaf drawn live by a fragment shader. |
 | **[Clothify](https://github.com/Bug-Producers/Clothify-)** | Flutter (Mobile/Web/Desktop), Riverpod, GoRouter, Supabase | Clothing store using MVVM architecture, Supabase Auth and PostgreSQL RLS, atomic order RPCs, RBAC admin dashboard, and unit/widget/E2E tests. |
 | **HealthLink Suite** ([Mobile](https://github.com/Khaled-Karam-DEV/healthlink_mobile) · [Desktop](https://github.com/Khaled-Karam-DEV/healthlink_desktop) · [Backend](https://github.com/Khaled-Karam-DEV/healthlink-backend)) | Flutter, Firebase, C++, Docker | Multi-platform healthcare system with a patient booking mobile app, Windows clinic dashboard (schedules, financials, ratings), and a containerized C++ backend. |
 | **[SkyWhisper](https://github.com/Khaled-Karam-DEV/SkyWhisper-mobile)** | Flutter, Dart | Cross-platform weather dashboard and analytics mobile app. |
